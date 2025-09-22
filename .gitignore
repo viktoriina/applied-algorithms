@@ -1,0 +1,5 @@
+.DS_Store
+operations_log.txt
+sequences.txt
+.idea/
+venv/
